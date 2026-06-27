@@ -15,7 +15,7 @@ A Machine Learning project that predicts whether a telecom customer will churn.
 
 ## Model Accuracy
 
-- 81%
+- 80%
 
 ## Features
 
